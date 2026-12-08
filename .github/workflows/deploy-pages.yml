@@ -27,7 +27,7 @@ jobs:
       - name: Prepare site files
         run: |
           mkdir -p _site/pngs _site/projects _site/nyc-taxi-fleet-optimization
-          cp index.html style.css resume.pdf projects.html journey.html image_portfolio.jpeg _site/
+          cp index.html style.css resume.pdf Daniel_Kang_Resume.pdf projects.html journey.html image_portfolio.jpeg _site/
           cp -R pngs/. _site/pngs/
           cp -R projects/. _site/projects/
           cp -R "Project/mgmt590-team03-project/docs/." _site/nyc-taxi-fleet-optimization/
